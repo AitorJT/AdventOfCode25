@@ -52,3 +52,6 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+/.vs/AdventOfCode25/CopilotIndices/17.14.698.11175
+/.vs/AdventOfCode25/FileContentIndex
+/.vs/AdventOfCode25/v17
